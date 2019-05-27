@@ -20,24 +20,34 @@ This header is used to be eligible for the HTTP Strict Transport Security (HSTS)
 
 ### `X-Content-Type-Options: nosniff`
 
-Example
+This header helps prevent browsers from trying to guess ("sniff") the MIME type, which can have security implications.
+
+More info: https://helmetjs.github.io/docs/dont-sniff-mimetype/
 
 ### `X-DNS-Prefetch-Control: off`
 
-Example
+This header disable browsers' DNS prefetching.
+
+More info: https://helmetjs.github.io/docs/dns-prefetch-control/
 
 ### `X-Download-Options: noopen`
 
-Example
+This header prevents Internet Explorer from executing downloads in your site's context. By default, old versions of Internet Explorer will allow you to open those HTML files in the context of your site, which means that an untrusted HTML page could start doing bad things in the context of your pages.
+
+More info: https://helmetjs.github.io/docs/ienoopen/
 
 ### `X-Frame-Options: SAMEORIGIN`
 
-Example
+This header mitigates clickjacking attacks. Clickjacking can be used to get you to click anything you don't want to.
+
+More info: https://helmetjs.github.io/docs/frameguard/
 
 ### `X-Response-Time: 19.493ms`
 
-Example
+This header tells the client how long the server took to respond to this request. These metrics can be used for analytics or debugging.
 
 ### `X-XSS-Protection: 1; mode=block`
 
-Example
+This header prevents reflected XSS attacks. This header provides a quick win and basic protection, but this header does not save you from XSS attacks. This tells browsers to detect and block reflected XSS.
+
+More info: https://helmetjs.github.io/docs/xss-filter/
