@@ -1,4 +1,4 @@
-Staart sends some response errors which Express.js doesn't by default. These are for protections and analytics.
+Staart sends some response headers which Express.js doesn't by default. These are for protections and analytics.
 
 This is an example of the headers in a response:
 
