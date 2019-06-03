@@ -8,7 +8,10 @@ X-Content-Type-Options: nosniff
 X-DNS-Prefetch-Control: off
 X-Download-Options: noopen
 X-Frame-Options: SAMEORIGIN
-X-Response-Time: 19.493ms
+X-RateLimit-Limit: 200
+X-RateLimit-Remaining: 186
+X-RateLimit-Reset: 1559552198
+X-Response-Time: 1.957ms
 X-XSS-Protection: 1; mode=block
 ```
 
@@ -51,3 +54,15 @@ This header tells the client how long the server took to respond to this request
 This header prevents reflected XSS attacks. This header provides a quick win and basic protection, but this header does not save you from XSS attacks. This tells browsers to detect and block reflected XSS.
 
 More info: https://helmetjs.github.io/docs/xss-filter/
+
+### `X-RateLimit-Limit: 200`
+
+This header tells you the maximum amount of requests you can do in a period of time. By default, this is 200 requests per minute from an IP address.
+
+### `X-RateLimit-Remaining: 186`
+
+This header tells you the number of requests you have remaining. In this example, you have 186 out of 200 requests remaining this minute.
+
+### `X-RateLimit-Reset: 1559552198`
+
+This headers tells you when your rate limit will be reset. After that, your quota will be back to 200 requests. The time is given as a UNIX timestamp.
