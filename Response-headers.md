@@ -9,6 +9,7 @@ X-DNS-Prefetch-Control: off
 X-Download-Options: noopen
 X-Frame-Options: SAMEORIGIN
 X-RateLimit-Limit: 200
+X-RateLimit-Limit-Type: public
 X-RateLimit-Remaining: 186
 X-RateLimit-Reset: 1559552198
 X-Response-Time: 1.957ms
@@ -54,6 +55,10 @@ This header tells the client how long the server took to respond to this request
 This header prevents reflected XSS attacks. This header provides a quick win and basic protection, but this header does not save you from XSS attacks. This tells browsers to detect and block reflected XSS.
 
 More info: https://helmetjs.github.io/docs/xss-filter/
+
+### `X-RateLimit-Limit-Type: public`
+
+This header tells you the type of rate limiting applied to you. This can be `public` if you are unauthenticated or `api-key` if you use the `X-Api-Key` header in your request.
 
 ### `X-RateLimit-Limit: 200`
 
