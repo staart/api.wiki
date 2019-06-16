@@ -25,6 +25,6 @@ To add redirects, simple create a `redirects.yml` file in the `./src` directory,
 - /ext1 https://google.com # Redirects example.com/ext1 to google.com
 ```
 
-# Static files
+## Static files
 
 All static files, such as images and HTML/CSS/JS files are served from the `./static` folder.
