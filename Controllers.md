@@ -48,4 +48,4 @@ export class AdminController {
 }
 ```
 
-You can use the `@Wrapper()` and `@Middleware()` decorators instead of their `Class` versions to add them to a single route function.
+You can use the `@Wrapper()` and `@Middleware()` decorators instead of their `Class` versions to add them to a single route function. More information about decorators is available in the [Overnight.js documentation](https://github.com/seanpmaxwell/overnight).
