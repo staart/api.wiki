@@ -47,3 +47,5 @@ export class AdminController {
   }
 }
 ```
+
+You can use the `@Wrapper()` and `@Middleware()` decorators instead of their `Class` versions to add them to a single route function.
