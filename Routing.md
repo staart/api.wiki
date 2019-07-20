@@ -18,7 +18,7 @@ This will automatically create the route `GET /user/:id` by importing the `UserC
 
 ## Redirects
 
-To add redirects, simple create a `redirects.yml` file in the `./src` directory, for example:
+To add redirects, simply create a `redirects.yml` file in the `./src` directory, for example:
 
 ```yaml
 - /hello /about # Redirects example.com/hello to example.com/about
